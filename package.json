@@ -24,7 +24,7 @@
     "@tailwindcss/typography": "^0.5.20",
     "cssnano": "^10.2.0",
     "daisyui": "^5.8.3",
-    "html-minifier-terser": "^7.2.0",
+    "html-minifier-terser": "^8.0.0",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5"
   },
